@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moobster SMP Market</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>Moobster SMP Market</h2>
+
+    <div class="menu">
+        <a href="#">Hem</a>
+        <a href="#">Butiker</a>
+        <a href="#">Logga in</a>
+    </div>
+</nav>
+
+<section class="hero">
+
+    <h1>Moobster SMP Market</h1>
+
+    <p>Hitta alla spelarbutiker på Moobster SMP.</p>
+
+    <input type="text" placeholder="Sök efter ett föremål...">
+
+    <button>Sök</button>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
